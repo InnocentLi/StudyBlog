@@ -316,7 +316,7 @@ Java 面向对象的三大特征是：
 
 ### 5.1 封装（Encapsulation）
 封装就是将对象内部的状态和实现细节隐藏起来，通过受控的公开方法与外界交互。
-完整代码及运行示例：[点击查看 Student 封装示例](../../../../../BackEnd/Java/JavaBasic/02Encapsulation.java)。
+完整代码及运行示例：[点击查看 Student 封装示例](./02Encapsulation.java)。
 
 例如：
 ```java
@@ -400,7 +400,7 @@ public class BankAccount {
 
 继承是通过现有类定义新类的机制。
 
-完整代码及运行示例：[点击查看继承示例](../../../../../BackEnd/Java/JavaBasic/02Inheritance.java)。
+完整代码及运行示例：[点击查看继承示例](./02Inheritance.java)。
 
 Java 使用 extends 表示类继承。
 ```java
@@ -947,7 +947,7 @@ Java 中的对象拷贝主要涉及三种情况：
 
 下面的三个小例子共用以下类：`Address` 保存可修改的城市，`Person` 持有一个地址。`clone()` 实现浅拷贝，`deepCopy()` 则同时复制地址。
 
-完整可运行示例：[查看三种拷贝的 Java 代码](../../../../../BackEnd/Java/JavaBasic/02copy.java)。
+完整可运行示例：[查看三种拷贝的 Java 代码](./02copy.java)。
 
 
 ```java
@@ -1413,7 +1413,7 @@ List<Person> list2 = new ArrayList<>(list1);
 
 最终要理解的核心区别是：引用拷贝不创建对象；浅拷贝创建外层对象；深拷贝进一步隔离内部可变对象。
 
-![引用拷贝、浅拷贝与深拷贝的对象引用关系对比](../img/javabasic008.png)
+![引用拷贝、浅拷贝与深拷贝的对象引用关系对比](./img/javabasic008.png)
 
 
 ## 10. Java Object 类详解

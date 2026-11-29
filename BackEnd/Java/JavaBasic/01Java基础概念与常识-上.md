@@ -297,7 +297,7 @@ JDK 9 前后对比
 
 第一阶段：开发和编译
 
-![Java 程序开发、编译与执行流程](../img/javabasic001.png)
+![Java 程序开发、编译与执行流程](./img/javabasic001.png)
 
 这里最重要的区别是：
 
@@ -471,7 +471,7 @@ public static long calculate() {
 
 例如：
 
-![Java、Kotlin 和 Scala 编译并运行流程](../img/javabasic002.png)
+![Java、Kotlin 和 Scala 编译并运行流程](./img/javabasic002.png)
 
 所以，Java 是编程语言，JVM 是运行平台，两者不能完全画等号。
 ### 5.5 字节码相关公式
@@ -676,7 +676,7 @@ Ahead-of-Time Compilation（提前编译）
 
 ### 7.2 JIT 和 AOT 的执行流程有什么不同？
 JIT：常见的 HotSpot JVM 执行模式
-![Java 从源码编译到 HotSpot JVM 执行的流程图](../img/javabasic003.png)
+![Java 从源码编译到 HotSpot JVM 执行的流程图](./img/javabasic003.png)
 
 - **编译阶段：** `javac` 将 `Hello.java` 编译为 `Hello.class` 字节码。
 - **解释执行：** HotSpot JVM 加载字节码后，可以由解释器解释执行。
@@ -684,7 +684,7 @@ JIT：常见的 HotSpot JVM 执行模式
 - **协同工作：** 解释器和 JIT 可以共同参与程序执行；是否触发 JIT 及采用哪些优化，由 JVM 根据运行情况决定，并非所有代码都会被 JIT 编译。
 
 AOT：以 GraalVM Native Image 为例
-![GraalVM Native Image 的 AOT 提前编译流程](../img/javabasic004.png)
+![GraalVM Native Image 的 AOT 提前编译流程](./img/javabasic004.png)
 
 这里的 Native Image 是提前生成本地可执行文件的技术。
 
@@ -709,7 +709,7 @@ AOT：以 GraalVM Native Image 为例
 | 典型应用 | 长期运行的 Java 后端服务 | Serverless、CLI、快速扩容服务 |
 | 部署产物 | 常见为 JAR / WAR | 本地可执行文件 |
 
-![JIT 与 AOT 编译流程简明对比](../img/javabasic005.png)
+![JIT 与 AOT 编译流程简明对比](./img/javabasic005.png)
 
 注意：这里对比的是HotSpot JIT 模式与 GraalVM Native Image，并不代表所有 AOT 技术都具有完全相同的特点。
 ### 7.4 AOT 为什么启动更快？
@@ -1161,7 +1161,7 @@ Java 和 C++ 都支持面向对象编程，也都具有封装、继承和多态�
 | 对象生命周期 | 通常由 GC 负责回收对象 | 可以通过确定性析构管理资源 |
 | 跨平台 | JVM 字节码具有可移植性 | 通常针对不同目标平台编译 |
 
-![Java 与 C++ 的执行和内存管理路径简明对比](../img/javabasic006.png)
+![Java 与 C++ 的执行和内存管理路径简明对比](./img/javabasic006.png)
 
 接下来深入解释其中最重要的四个区别。
 ### 9.2 Java 为什么不提供普通指针运算？
@@ -1519,7 +1519,7 @@ Java 支持三种注释方式。
 | 多行注释 | `/* ... */` | 解释一段逻辑 |
 | 文档注释 | `/** ... */` | 编写 API 文档，可通过 Javadoc 生成文档 |
 
-![Java 注释示例](../img/javabasic007.png)
+![Java 注释示例](./img/javabasic007.png)
 
 ### 10.1 重点
 - 注释不参与程序执行，通常不保留在 .class 字节码中。

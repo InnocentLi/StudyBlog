@@ -2,7 +2,7 @@
 
 ## 1. Java 异常机制（Exception）
 
-![Java 异常体系结构图](../img/javabasic009.png)
+![Java 异常体系结构图](./img/javabasic009.png)
 
 ### 1.1 Exception 和 Error 的区别
 Java 中所有异常和错误的共同父类是 `java.lang.Throwable`。

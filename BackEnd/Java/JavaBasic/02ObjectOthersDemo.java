@@ -8,7 +8,7 @@
  * - finalize()：已弃用的对象终结方法
  * - ==  vs  equals()：引用比较 vs 内容比较
  * 
- * Link: doc/BackEnd/Java/JavaBasic/src/02Java基础概念与常识-中.md
+ * Link: BackEnd/Java/JavaBasic/02Java基础概念与常识-中.md
  */
 package BackEnd.Java.JavaBasic;
 class ObjectOthersDemo {
@@ -198,7 +198,7 @@ class ObjectOthersDemo {
 
 /*
  * 源文档链接：
- * https://github.com/InnocentLi/StudyBlog/blob/main/doc/BackEnd/Java/JavaBasic/src/02Java基础概念与常识-中.md
+ * https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/02Java基础概念与常识-中.md
  * 
  * 对应章节：
  * - 10. Object 类概述

@@ -1,7 +1,5 @@
 # 14 Java集合概念-下（List、Map、Queue 详解）
 
-> 参考：JavaGuide《Java 集合常见面试题总结》。上篇讲了集合体系与 `Set`，本文讲解 `List`、`Map`、`Queue`。
-
 ## 1. List 详解
 
 ### 1.1 ArrayList、LinkedList、Vector 对比

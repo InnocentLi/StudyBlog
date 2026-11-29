@@ -167,7 +167,7 @@ Map<String, String> map = personList.stream().collect(
 一句话总结：不要在 foreach 循环里直接对集合做 `add`/`remove`；删除元素用 `Iterator.remove()` 或 `removeIf()`。
 
 ### 3.1 原理
-遍历集合时，foreach 底层使用 `Iterator`（遍历数组时则是下标循环）。如果直接调用集合自身的 `add`/`remove`，而不是通过迭代器修改，迭代器就会发现结构被意外改动，抛出 `ConcurrentModificationException`。
+遍历集合时，foreach 底层使用 `Iterator`（遍历数组时则是下标循环）。如果直接调用集合自身的 `add`/`remove`，而不是通过迭代器修改，采用 fail-fast 的迭代器可能在后续迭代时检测到结构变更，并抛出 `ConcurrentModificationException`。
 
 以 `ArrayList` 为例：集合用 `modCount` 记录结构修改次数，迭代器保存一份 `expectedModCount`。迭代器在 `next()` 中比较两者，不一致就抛异常。
 

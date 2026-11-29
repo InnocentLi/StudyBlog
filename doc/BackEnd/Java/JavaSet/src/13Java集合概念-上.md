@@ -96,7 +96,7 @@ diff.removeAll(b);        // 差集 [1,2]
 | --- | --- | --- | --- |
 | 底层结构 | `HashMap`（数组 + 链表 + 红黑树） | `LinkedHashMap`（哈希表 + 双向链表） | `TreeMap`（红黑树） |
 | 是否有序 | 无序 | 按插入顺序 | 按排序规则有序 |
-| 是否允许 `null` | 允许一个 | 允许一个 | 不允许（自然排序下会 NPE） |
+| 是否允许 `null` | 允许一个 | 允许一个 | 自然排序不允许；使用支持 `null` 的比较器时允许 |
 | 判重依据 | `hashCode()` + `equals()` | `hashCode()` + `equals()` | `compareTo()` / `compare()` 返回 0 |
 | 增删查复杂度 | 平均 O(1) | 平均 O(1) | O(log n) |
 | 线程安全 | 否 | 否 | 否 |
@@ -158,7 +158,7 @@ public HashSet(Collection<? extends E> c)
 4. 下标位置不为空：
    - 头节点 hash 相同且（`==` 或 `equals`）相同 → 视为重复；
    - 否则若是红黑树节点 → 按树的方式查找/插入；
-   - 否则遍历链表，找到相同 key 则重复，到末尾则尾插新节点（链表长度 ≥ 8 且数组长度 ≥ 64 时转为红黑树）。
+   - 否则遍历链表，找到相同 key 则重复，到末尾则尾插新节点（JDK 8 中，桶内已有至少 8 个节点时，插入新节点会尝试树化；数组长度不足 64 时优先扩容）。
 5. 元素个数超过 `threshold = capacity * loadFactor` 时触发扩容，容量翻倍。
 
 ```java
@@ -314,7 +314,7 @@ Set<Student> set = new TreeSet<>(
 - 既没有实现 `Comparable` 又没有传入 `Comparator` 时，`add` 会抛出 `ClassCastException`。
 - `TreeSet` **判断重复的依据是比较结果为 0**，而不是 `equals()`。如果 `compareTo` 只比较 `age`，两个年龄相同、姓名不同的学生会被认为是同一个元素而丢失一个。
 - 应保证 `compareTo` 与 `equals` 的结果一致，否则会造成违反 `Set` 契约的怪异行为。
-- 不允许 `null`：自然排序下 `null` 无法调用 `compareTo`，会抛出 `NullPointerException`。
+- 自然排序拒绝 `null`，添加时会抛出 `NullPointerException`；如果显式传入支持 `null` 的比较器（如 `Comparator.nullsFirst(Comparator.naturalOrder())`），则可以存入 `null`。
 
 ### 5.3 NavigableSet 导航方法
 ```java
@@ -370,13 +370,13 @@ Collections.singleton(e);           // 单元素不可变集合
 `HashSet`、`LinkedHashSet`、`TreeSet` 的底层都是非线程安全的 Map：
 - 多线程同时 `add` 可能导致数据丢失、`size` 不准确。
 - JDK 7 及以前的 `HashMap` 在并发扩容时可能形成环形链表导致死循环；JDK 8 虽然改为尾插法避免了死循环，但仍然存在数据覆盖等问题。
-- 遍历时被其他线程修改会抛出 `ConcurrentModificationException`。
+- 遍历时若发生结构性修改，迭代器可能抛出 `ConcurrentModificationException`。
 
 ### 7.2 线程安全的方案
 | 方案 | 原理 | 特点 |
 | --- | --- | --- |
 | `Collections.synchronizedSet(set)` | 所有方法加 `synchronized` | 简单，但粒度粗、并发性能一般；遍历时需手动同步 |
-| `CopyOnWriteArraySet` | 内部基于 `CopyOnWriteArrayList`，写时复制数组 | 读无锁；适合**读多写少**、元素少；写入开销大，有弱一致性 |
+| `CopyOnWriteArraySet` | 内部基于 `CopyOnWriteArrayList`，写时复制数组 | 读无锁；适合**读多写少**、元素少；写入开销大，迭代器遍历创建时的快照 |
 | `ConcurrentHashMap.newKeySet()` | 基于 `ConcurrentHashMap` | 高并发首选，无序 |
 | `ConcurrentSkipListSet` | 基于跳表 | 线程安全且**有序**，对应并发版 `TreeSet` |
 
@@ -395,13 +395,13 @@ synchronized (syncSet) {
 ## 8. 快速失败（fail-fast）与迭代器
 
 ### 8.1 ConcurrentModificationException
-使用 for-each 遍历集合时修改集合结构，会触发 fail-fast：
+使用 for-each 遍历集合时直接修改集合结构，迭代器可能在后续调用 `next()` 时抛出异常：
 
 ```java
 Set<Integer> set = new HashSet<>(Arrays.asList(1, 2, 3, 4));
 for (Integer i : set) {
     if (i == 2) {
-        set.remove(i); // 抛出 ConcurrentModificationException
+        set.remove(i); // 若随后调用迭代器的 next()，该调用会检测到修改并抛出异常
     }
 }
 ```
@@ -483,7 +483,7 @@ Set<String> s2 = Arrays.stream(arr).collect(Collectors.toSet());
 特别注意：`Arrays.asList()` 返回的是 `Arrays` 内部类 `ArrayList`，长度固定，调用 `add`/`remove` 会抛出 `UnsupportedOperationException`；且对基本类型数组使用时，整个数组会被当作一个元素。
 
 ### 9.10 HashSet 能存 null 吗？TreeSet 呢？
-`HashSet` 和 `LinkedHashSet` 可以存一个 `null`（`HashMap` 允许 key 为 `null`，hash 为 0）；`TreeSet` 不允许（自然排序下抛 NPE）。
+`HashSet` 和 `LinkedHashSet` 可以存一个 `null`（`HashMap` 允许 key 为 `null`，hash 为 0）；`TreeSet` 在自然排序下拒绝 `null`，使用支持 `null` 的比较器时可以存入一个 `null`。
 
 ### 9.11 HashSet 的扩容机制
 默认初始容量 16、负载因子 0.75，当元素数超过 `容量 × 0.75` 时扩容为原来的 2 倍，并重新分布元素（JDK 8 通过 `hash & oldCap` 判断元素留在原位置还是移动 `oldCap`）。容量始终保持为 2 的幂，以便用位运算 `(n - 1) & hash` 代替取模。

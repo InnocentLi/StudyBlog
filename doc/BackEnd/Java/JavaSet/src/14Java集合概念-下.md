@@ -57,7 +57,7 @@ Iterator<Integer> it = list.iterator();  // 或使用 Iterator.remove()
 
 ### 1.5 CopyOnWriteArrayList
 - 写操作加锁并**复制整个数组**，在新数组上修改后替换引用；读操作无锁。
-- 读多写少场景适用；缺点是写开销大、占内存、读到的是**弱一致性**快照（不保证实时）。
+- 适用于读多写少的场景，写入开销较大。迭代器遍历创建时的数组快照，后续修改对该迭代器不可见。
 - 迭代器不会抛 `ConcurrentModificationException`，但迭代器不支持 `remove`。
 
 ## 2. Map 详解
@@ -67,15 +67,15 @@ Iterator<Integer> it = list.iterator();  // 或使用 Iterator.remove()
 | --- | --- | --- | --- | --- | --- |
 | 底层结构 | 数组 + 链表 + 红黑树 | HashMap + 双向链表 | 红黑树 | 数组 + 链表 | 数组 + 链表 + 红黑树 |
 | 是否有序 | 无序 | 插入/访问顺序 | key 排序 | 无序 | 无序 |
-| key 允许 `null` | 一个 | 一个 | 否 | 否 | 否 |
+| key 允许 `null` | 一个 | 一个 | 比较器支持时允许 | 否 | 否 |
 | value 允许 `null` | 是 | 是 | 是 | 否 | 否 |
 | 线程安全 | 否 | 否 | 否 | 是（整表 `synchronized`） | 是（CAS + `synchronized` 锁桶） |
 | 查找复杂度 | 平均 O(1) | 平均 O(1) | O(log n) | O(1) | 平均 O(1) |
 
 ### 2.2 HashMap 底层结构（JDK 8）
 - 数组（`Node<K,V>[] table`）+ 链表 + 红黑树。
-- 链表长度 ≥ 8 且数组长度 ≥ 64 时链表转红黑树；若数组长度 < 64，则优先**扩容**而不是转树。
-- 红黑树节点数 ≤ 6 时退化回链表。
+- `put` 向已有至少 8 个节点的链表桶插入新节点时尝试树化。数组长度达到 64 时转为红黑树，否则优先扩容。
+- 扩容拆分树桶时，节点数不超过 6 的一侧转回链表。普通删除时，是否转回链表取决于树的结构。
 - 默认初始容量 16，负载因子 0.75，容量始终是 2 的幂。
 
 ### 2.3 put 流程
@@ -130,7 +130,7 @@ class LRUCache<K, V> extends LinkedHashMap<K, V> {
 
 ### 2.9 TreeMap
 - 基于红黑树，key 按自然排序或 `Comparator` 排序，提供 `firstKey()`、`floorKey()`、`headMap()`、`subMap()` 等导航方法。
-- key 不允许 `null`；判重依据与 `TreeSet` 相同，是比较结果为 0。
+- 自然排序拒绝 `null` 键，使用支持 `null` 的比较器时可以存入一个 `null` 键。与 `TreeSet` 一样，比较结果为 0 时视为同一个键。
 
 ### 2.10 ConcurrentHashMap
 | 对比项 | JDK 7 | JDK 8+ |
@@ -171,9 +171,9 @@ map.values();
 | 方法 | 作用 |
 | --- | --- |
 | `getOrDefault(k, d)` | key 不存在返回默认值 |
-| `putIfAbsent(k, v)` | key 不存在才放入 |
-| `computeIfAbsent(k, f)` | key 不存在时计算并放入 |
-| `computeIfPresent(k, f)` | key 存在时重新计算 |
+| `putIfAbsent(k, v)` | key 不存在或当前值为 `null` 时放入 |
+| `computeIfAbsent(k, f)` | key 不存在或当前值为 `null` 时计算，结果非 `null` 才放入 |
+| `computeIfPresent(k, f)` | key 当前值非 `null` 时重新计算，结果为 `null` 时移除映射 |
 | `merge(k, v, f)` | 合并（常用于计数、分组） |
 
 ### 2.13 hashCode 冲突与 key 的选择
@@ -183,7 +183,7 @@ map.values();
 ## 3. Queue 与 Deque 详解
 
 ### 3.1 Queue 与 Deque 的区别
-- `Queue`：单端队列，先进先出（FIFO），只能一端入、另一端出。
+- `Queue`：提供入队、出队和查看队首的操作。出队顺序由实现决定，常见的是先进先出（FIFO），`PriorityQueue` 则按优先级出队。
 - `Deque`：双端队列，两端都可入队出队，既可作队列也可作栈。
 
 | Queue 方法 | 失败抛异常 | 失败返回特殊值 |

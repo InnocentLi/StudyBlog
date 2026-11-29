@@ -17,7 +17,7 @@ docker compose up -d --build
 docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/02Encapsulation.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.Student'
 ```
 
-预期输出 `20`。运行继承示例：
+预期依次输出两行：`20` 和 `Tom`。运行继承示例：
 
 ```powershell
 docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/02Inheritance.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.InheritanceDemo'

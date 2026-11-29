@@ -1,4 +1,4 @@
-package BackEnd.Java.JavaBasic;
+package BackEnd.Java.JavaBasic.src;
 
 import java.io.*;
 

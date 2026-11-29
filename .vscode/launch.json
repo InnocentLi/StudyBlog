@@ -8,35 +8,35 @@
             "type": "java",
             "name": "StringDemo",
             "request": "launch",
-            "mainClass": "BackEnd.Java.JavaBasic.StringDemo",
+            "mainClass": "BackEnd.Java.JavaBasic.src.StringDemo",
             "projectName": "StudyBlog_fa1c6b50"
         },
         {
             "type": "java",
             "name": "ObjectOthersDemo",
             "request": "launch",
-            "mainClass": "BackEnd.Java.JavaBasic.ObjectOthersDemo",
+            "mainClass": "BackEnd.Java.JavaBasic.src.ObjectOthersDemo",
             "projectName": "StudyBlog_fa1c6b50"
         },
         {
             "type": "java",
             "name": "CopyDemo",
             "request": "launch",
-            "mainClass": "BackEnd.Java.JavaBasic.CopyDemo",
+            "mainClass": "BackEnd.Java.JavaBasic.src.CopyDemo",
             "projectName": "StudyBlog_fa1c6b50"
         },
         {
             "type": "java",
             "name": "InheritanceDemo",
             "request": "launch",
-            "mainClass": "BackEnd.Java.JavaBasic.InheritanceDemo",
+            "mainClass": "BackEnd.Java.JavaBasic.src.InheritanceDemo",
             "projectName": "StudyBlog_fa1c6b50"
         },
         {
             "type": "java",
             "name": "Student",
             "request": "launch",
-            "mainClass": "BackEnd.Java.JavaBasic.Student",
+            "mainClass": "BackEnd.Java.JavaBasic.src.Student",
             "projectName": "StudyBlog_fa1c6b50"
         },
         {

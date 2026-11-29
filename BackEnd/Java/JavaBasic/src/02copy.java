@@ -1,4 +1,4 @@
-package BackEnd.Java.JavaBasic;
+package BackEnd.Java.JavaBasic.src;
 
 class CopyDemo {
     // 可变的地址对象：修改 city 可以观察拷贝后的共享关系

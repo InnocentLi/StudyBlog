@@ -1,11 +1,11 @@
 /**
  * 封装示例
- *  docker run --rm --mount "type=bind,source=${PWD}\BackEnd\Java\JavaBasic,target=/src,readonly" eclipse-temurin:17-jdk sh -c 'javac -encoding UTF-8 -d /tmp /src/02Encapsulation.java && java -cp /tmp BackEnd.Java.JavaBasic.Student'
+ *  docker run --rm --mount "type=bind,source=${PWD}\BackEnd\Java\JavaBasic\src,target=/src,readonly" eclipse-temurin:17-jdk sh -c 'javac -encoding UTF-8 -d /tmp /src/02Encapsulation.java && java -cp /tmp BackEnd.Java.JavaBasic.src.Student'
  */
 
 //封装（Encapsulation）示例
 // 通过封装可以保护对象的状态，避免外部直接修改字段，提供受控的访问方式
-package BackEnd.Java.JavaBasic;
+package BackEnd.Java.JavaBasic.src;
 
 class Student {
 

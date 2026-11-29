@@ -1,8 +1,8 @@
 //  继承示例
-//  docker run --rm --mount "type=bind,source=${PWD}\BackEnd\Java\JavaBasic,target=/src,readonly" eclipse-temurin:17-jdk sh -c 'javac -encoding UTF-8 -d /tmp /src/02Inheritance.java && java -cp /tmp BackEnd.Java.JavaBasic.InheritanceDemo'
+//  docker run --rm --mount "type=bind,source=${PWD}\BackEnd\Java\JavaBasic\src,target=/src,readonly" eclipse-temurin:17-jdk sh -c 'javac -encoding UTF-8 -d /tmp /src/02Inheritance.java && java -cp /tmp BackEnd.Java.JavaBasic.src.InheritanceDemo'
  
 
-package BackEnd.Java.JavaBasic;
+package BackEnd.Java.JavaBasic.src;
 
 class Animal {
     protected String name;

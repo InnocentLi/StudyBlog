@@ -14,19 +14,19 @@ docker compose up -d --build
 **Java**
 
 ```powershell
-docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/02Encapsulation.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.Student'
+docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/src/02Encapsulation.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.src.Student'
 ```
 
 预期依次输出两行：`20` 和 `Tom`。运行继承示例：
 
 ```powershell
-docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/02Inheritance.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.InheritanceDemo'
+docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/src/02Inheritance.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.src.InheritanceDemo'
 ```
 
 运行引用拷贝、浅拷贝和深拷贝示例：
 
 ```powershell
-docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/02copy.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.CopyDemo'
+docker compose exec dev sh -c 'mkdir -p /tmp/studyblog && javac -encoding UTF-8 -d /tmp/studyblog BackEnd/Java/JavaBasic/src/02copy.java && java -Dfile.encoding=UTF-8 -cp /tmp/studyblog BackEnd.Java.JavaBasic.src.CopyDemo'
 ```
 
 运行其他 Java 示例时，请替换源文件路径和主类名；有 `package` 声明时使用包含包名的主类名。

@@ -8,9 +8,9 @@
  * 4. 字符串拼接的最佳实践
  * 5. 字符串常量池与 intern()
  * 
- * Link: https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/02Java基础概念与常识-中.md
+ * Link: https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/doc/02Java基础概念与常识-中.md
  */
-package BackEnd.Java.JavaBasic;
+package BackEnd.Java.JavaBasic.src;
 class StringDemo {
     
     // ============ 1. String 不可变性演示 ============
@@ -295,7 +295,7 @@ class StringDemo {
 
 /*
  * 源文档链接：
- * https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/02Java基础概念与常识-中.md
+ * https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/doc/02Java基础概念与常识-中.md
  * 
  * 对应章节：
  * - 13. Java String 详解

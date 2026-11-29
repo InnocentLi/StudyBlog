@@ -8,9 +8,9 @@
  * - finalize()：已弃用的对象终结方法
  * - ==  vs  equals()：引用比较 vs 内容比较
  * 
- * Link: BackEnd/Java/JavaBasic/02Java基础概念与常识-中.md
+ * Link: BackEnd/Java/JavaBasic/doc/02Java基础概念与常识-中.md
  */
-package BackEnd.Java.JavaBasic;
+package BackEnd.Java.JavaBasic.src;
 class ObjectOthersDemo {
     
     // ============ ① getClass() 示例 ============
@@ -56,7 +56,7 @@ class ObjectOthersDemo {
         PersonWithoutToString p1 = new PersonWithoutToString();
         System.out.println("未重写 toString()");
         System.out.println(p1);
-        // 输出类似: BackEnd.Java.JavaBasic.ObjectOthersDemo$PersonWithoutToString@18b4aac2
+        // 输出类似: BackEnd.Java.JavaBasic.src.ObjectOthersDemo$PersonWithoutToString@18b4aac2
         
         // 重写 toString()
         Person p2 = new Person("Alice", 25);
@@ -198,7 +198,7 @@ class ObjectOthersDemo {
 
 /*
  * 源文档链接：
- * https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/02Java基础概念与常识-中.md
+ * https://github.com/InnocentLi/StudyBlog/blob/main/BackEnd/Java/JavaBasic/doc/02Java基础概念与常识-中.md
  * 
  * 对应章节：
  * - 10. Object 类概述

@@ -15,6 +15,16 @@
 
 ### SQL
 
+## 人工智能
+
+- [AI 基础](AI/Foundations/)
+- [机器学习](AI/MachineLearning/)
+- [深度学习](AI/DeepLearning/)
+- [自然语言处理](AI/NaturalLanguageProcessing/)
+- [计算机视觉](AI/ComputerVision/)
+- [强化学习](AI/ReinforcementLearning/)
+- [大语言模型](AI/LargeLanguageModels/)
+
 ## 数据结构与算法
 
 - [Java 数据结构与算法：线性查找](doc/Algorithm/DSAJava/LinearSearch/readme.md)

@@ -21,4 +21,4 @@ Java 中有许多语法糖，了解它们有助于更好地理解代码的执行
 
 ## 参考资源
 
-- [JavaGuide - Java 语法糖详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/syntactic-sugar.md)
+- [StudyBlog - Java 语法糖详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/syntactic-sugar.md)

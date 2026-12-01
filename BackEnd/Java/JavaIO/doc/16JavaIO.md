@@ -56,11 +56,11 @@ try (InputStream fis = new FileInputStream("input.txt")) {
 }
 ```
 
-input.txt 共 11 字节，跳过前 2 字节后剩余内容为 JavaGuide。输出：
+input.txt 共 11 字节，跳过前 2 字节后剩余内容为 StudyBlog。输出：
 ```text
 Number of remaining bytes:11
 The actual number of bytes skipped:2
-The content read from file:JavaGuide
+The content read from file:StudyBlog
 ```
 
 实际项目中很少单独逐字节读取 FileInputStream：逐字节读写时配合 BufferedInputStream 使用；一次性读全部内容时直接用 readAllBytes()，并显式指定编码：
@@ -123,14 +123,14 @@ try (ObjectInputStream in = new ObjectInputStream(new FileInputStream("object.da
 ```java
 try (FileOutputStream output = new FileOutputStream("output.txt")) {   // 覆盖模式
 // new FileOutputStream("output.txt", true)  → 追加模式
-    byte[] array = "JavaGuide".getBytes(StandardCharsets.UTF_8);
+    byte[] array = "StudyBlog".getBytes(StandardCharsets.UTF_8);
     output.write(array);
 } catch (IOException e) {
     e.printStackTrace();
 }
 ```
 
-运行后 output.txt 内容为 JavaGuide。和 FileInputStream 一样，FileOutputStream 通常配合 BufferedOutputStream 使用：
+运行后 output.txt 内容为 StudyBlog。和 FileInputStream 一样，FileOutputStream 通常配合 BufferedOutputStream 使用：
 ```java
 BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream("output.txt"));
 ```
@@ -142,7 +142,7 @@ try (DataOutputStream dos = new DataOutputStream(new FileOutputStream("out.bin")
     dos.writeBoolean(true);
     dos.writeByte(1);
     dos.writeInt(100);
-    dos.writeUTF("JavaGuide");
+    dos.writeUTF("StudyBlog");
 }
 ```
 
@@ -150,7 +150,7 @@ try (DataOutputStream dos = new DataOutputStream(new FileOutputStream("out.bin")
 一句话：把实现了 Serializable 的对象序列化为二进制字节写入输出流。
 ```java
 try (ObjectOutputStream output = new ObjectOutputStream(new FileOutputStream("person.data"))) {
-    Person person = new Person("Guide哥", "JavaGuide作者");   // Person implements Serializable
+    Person person = new Person("Guide哥", "StudyBlog作者");   // Person implements Serializable
     output.writeObject(person);
 }
 ```
@@ -394,7 +394,7 @@ public class BufferedInputStream extends FilterInputStream {
 一句话：先把要写的字节存入内部缓冲区，缓冲区满了或调用 flush / close 时再批量写到底层流，大幅减少 IO 次数。
 ```java
 try (BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream("output.txt"))) {
-    byte[] array = "JavaGuide".getBytes(StandardCharsets.UTF_8);
+    byte[] array = "StudyBlog".getBytes(StandardCharsets.UTF_8);
     bos.write(array);
 } catch (IOException e) {
     e.printStackTrace();

@@ -1,4 +1,4 @@
-## [Java 基础常见知识点&面试题总结(上)](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/java-basic-questions-01.md)
+## [Java 基础常见知识点&面试题总结(上)](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/java-basic-questions-01.md)
 
 #### Java 语言有哪些特点？
 
@@ -56,7 +56,7 @@
 
 #### 什么是可变长参数？
 
-## [Java 基础常见知识点&面试题总结(中)](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/java-basic-questions-02.md)
+## [Java 基础常见知识点&面试题总结(中)](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/java-basic-questions-02.md)
 
 ### 面向对象基础
 
@@ -107,7 +107,7 @@
 
 #### String 类型的变量和常量做“+”运算时发生了什么？
 
-## [Java 基础常见知识点&面试题总结(下)](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/java-basic-questions-03.md)
+## [Java 基础常见知识点&面试题总结(下)](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/java-basic-questions-03.md)
 
 #### Exception 和 Error 有什么区别？
 
@@ -177,7 +177,7 @@
 
 #### Java 中有哪些常见的语法糖？
 
-## [为什么 Java 中只有值传递？](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/why-there-only-value-passing-in-java.md)
+## [为什么 Java 中只有值传递？](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/why-there-only-value-passing-in-java.md)
 
 ### 形参&实参
 
@@ -194,7 +194,7 @@
 ### 为什么 Java 不引入引用传递呢？
 
 
-## [Java 序列化详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/serialization.md)
+## [Java 序列化详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/serialization.md)
 
 ### 什么是序列化和反序列化？
 
@@ -212,7 +212,7 @@
 
 #
 
-## [泛型&通配符详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/generics-and-wildcards.md)
+## [泛型&通配符详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/generics-and-wildcards.md)
 
 #### 什么是泛型？有什么作用？
 
@@ -238,7 +238,7 @@
 
 #### 以下代码是否能编译，为什么？
 
-## [Java 反射机制详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/reflection.md)
+## [Java 反射机制详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/reflection.md)
 
 ### 何为反射？
 
@@ -252,7 +252,7 @@
 
 #### 反射的一些基本操作
 
-## [Java 代理模式详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/proxy.md)
+## [Java 代理模式详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/proxy.md)
 
 ### 1. 代理模式
 
@@ -269,7 +269,7 @@
 ### 4. 静态代理和动态代理的对比
 
 
-## [BigDecimal 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/bigdecimal.md)
+## [BigDecimal 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/bigdecimal.md)
 
 ### BigDecimal 介绍
 
@@ -283,7 +283,7 @@
 
 ### BigDecimal 等值比较问题
 
-## [Java 魔法类 Unsafe 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/unsafe.md)
+## [Java 魔法类 Unsafe 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/unsafe.md)
 
 ### Unsafe 介绍
 
@@ -341,7 +341,7 @@
 
 
 
-## [Java SPI 机制详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/spi.md)
+## [Java SPI 机制详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/spi.md)
 
 ### SPI 介绍
 
@@ -360,7 +360,7 @@
 ### ServiceLoader 是什么？
 
 
-## [Java 语法糖详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/syntactic-sugar.md)
+## [Java 语法糖详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/syntactic-sugar.md)
 
 ### 什么是语法糖？
 
@@ -402,7 +402,7 @@
 
 # Java 集合
 
-## [Java 集合常见知识点&面试题总结(上)](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/collection/java-collection-questions-01.md)
+## [Java 集合常见知识点&面试题总结(上)](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/collection/java-collection-questions-01.md)
 
 ### 集合概述
 
@@ -476,7 +476,7 @@
 
 ### 数据结构延伸阅读
 
-## [Java 集合常见知识点&面试题总结(下)](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/collection/java-collection-questions-02.md)
+## [Java 集合常见知识点&面试题总结(下)](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/collection/java-collection-questions-02.md)
 
 ### Map（重要）
 
@@ -520,7 +520,7 @@
 
 #### 同步控制
 
-## [Java 容器使用注意事项总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/collection/java-collection-precautions-for-use.md)
+## [Java 容器使用注意事项总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/collection/java-collection-precautions-for-use.md)
 
 ### 集合判空
 
@@ -536,7 +536,7 @@
 
 # Java IO
 
-## [IO 基础知识总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/io/io-basis.md)
+## [IO 基础知识总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/io/io-basis.md)
 
 ### IO 流简介
 
@@ -564,7 +564,7 @@
 
 ### 随机访问流
 
-## [IO 设计模式总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/io/io-design-patterns.md)
+## [IO 设计模式总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/io/io-design-patterns.md)
 
 ### 装饰器模式
 
@@ -574,7 +574,7 @@
 
 ### 观察者模式
 
-## [IO 模型详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/io/io-model.md)
+## [IO 模型详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/io/io-model.md)
 
 ### 前言
 
@@ -594,7 +594,7 @@
 
 ### 参考
 
-## [NIO 核心知识总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/io/nio-basis.md)
+## [NIO 核心知识总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/io/nio-basis.md)
 
 ### NIO 简介
 
@@ -608,7 +608,7 @@
 
 # Java 并发
 
-## [Java 并发常见知识点&面试题总结（上）](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-concurrent-questions-01.md)
+## [Java 并发常见知识点&面试题总结（上）](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-concurrent-questions-01.md)
 
 ### 线程
 
@@ -664,7 +664,7 @@
 
 #### 如何预防和避免线程死锁？
 
-## [Java 并发常见知识点&面试题总结（中）](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-concurrent-questions-02.md)
+## [Java 并发常见知识点&面试题总结（中）](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-concurrent-questions-02.md)
 
 ### ⭐️ JMM（Java 内存模型）
 
@@ -770,7 +770,7 @@
 
 ### 参考
 
-## [Java 并发常见知识点&面试题总结（下）](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-concurrent-questions-03.md)
+## [Java 并发常见知识点&面试题总结（下）](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-concurrent-questions-03.md)
 
 #### ThreadLocal 有什么用？
 
@@ -862,7 +862,7 @@
 #### CyclicBarrier 的原理是什么？
 
 
-## [Java 锁详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-lock.md)
+## [Java 锁详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-lock.md)
 
 ### 一把锁到底保护什么？
 
@@ -888,7 +888,7 @@
 
 ### 参考资料
 
-## [乐观锁和悲观锁详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/optimistic-lock-and-pessimistic-lock.md)
+## [乐观锁和悲观锁详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/optimistic-lock-and-pessimistic-lock.md)
 
 ### 什么是悲观锁？
 
@@ -901,7 +901,7 @@
 #### CAS 算法
 
 
-## [CAS 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/cas.md)
+## [CAS 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/cas.md)
 
 ### Java 中 CAS 是如何实现的？
 
@@ -913,7 +913,7 @@
 
 #### 只能保证一个共享变量的原子操作
 
-## [JMM（Java 内存模型）详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/jmm.md)
+## [JMM（Java 内存模型）详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/jmm.md)
 
 ### 从 CPU 缓存模型说起
 
@@ -942,7 +942,7 @@
 
 
 
-## [Java 线程池详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-thread-pool-summary.md)
+## [Java 线程池详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-thread-pool-summary.md)
 
 ### 线程池介绍
 
@@ -1013,7 +1013,7 @@
 ### 线程池最佳实践
 
 
-## [Java 线程池最佳实践](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-thread-pool-best-practices.md)
+## [Java 线程池最佳实践](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-thread-pool-best-practices.md)
 
 ### 正确声明线程池
 
@@ -1052,7 +1052,7 @@
 ### 面试中怎么回答线程池参数配置？
 
 
-## [ThreadLocal 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/threadlocal.md)
+## [ThreadLocal 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/threadlocal.md)
 
 ### 前言
 
@@ -1100,7 +1100,7 @@
 
 #### 使用 MQ 发送消息给第三方系统
 
-## [Java 并发容器总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/java-concurrent-collections.md)
+## [Java 并发容器总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/java-concurrent-collections.md)
 
 ### ConcurrentHashMap
 
@@ -1121,7 +1121,7 @@
 ### ConcurrentSkipListMap
 
 
-## [Atomic 原子类总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/atomic-classes.md)
+## [Atomic 原子类总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/atomic-classes.md)
 
 ### Atomic 原子类介绍
 
@@ -1133,7 +1133,7 @@
 
 ### 对象的属性修改类型原子类
 
-## [AQS 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/aqs.md)
+## [AQS 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/aqs.md)
 
 ### AQS 介绍
 
@@ -1198,7 +1198,7 @@
 #### 公平锁与非公平锁的性能差异分析
 
 
-## [CompletableFuture 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/concurrent/completablefuture-intro.md)
+## [CompletableFuture 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/concurrent/completablefuture-intro.md)
 
 ### Future 介绍
 
@@ -1233,7 +1233,7 @@
 
 # MySQL
 
-## [MySQL 常见知识点&面试题总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md)
+## [MySQL 常见知识点&面试题总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/database/mysql/mysql-questions-01.md)
 
 ### MySQL 基础
 
@@ -1365,7 +1365,7 @@
 
 ### MySQL 学习资料推荐
 
-## [MySQL 高性能优化规范建议总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-high-performance-optimization-specification-recommendations.md)
+## [MySQL 高性能优化规范建议总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/database/mysql/mysql-high-performance-optimization-specification-recommendations.md)
 
 ### 数据库命名规范
 
@@ -1472,7 +1472,7 @@
 
 #### 对于程序连接数据库账号，遵循权限最小原则
 
-## [MySQL 索引详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-index.md)
+## [MySQL 索引详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/database/mysql/mysql-index.md)
 
 ### 索引介绍
 
@@ -1544,7 +1544,7 @@
 
 ### 数据结构延伸阅读
 
-## [MySQL 索引失效场景总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-index-invalidation.md)
+## [MySQL 索引失效场景总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/database/mysql/mysql-index-invalidation.md)
 
 ### SELECT \* 查询（成本权衡）
 
@@ -1566,7 +1566,7 @@
 
 # Gradle
 
-## [Gradle 核心概念总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/tools/gradle/gradle-core-concepts.md)
+## [Gradle 核心概念总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/tools/gradle/gradle-core-concepts.md)
 
 ### Gradle 介绍
 
@@ -1597,7 +1597,7 @@
 
 # Spring
 
-## [Spring 常见知识点&面试题总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/system-design/framework/spring/spring-knowledge-and-questions-summary.md)
+## [Spring 常见知识点&面试题总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/system-design/framework/spring/spring-knowledge-and-questions-summary.md)
 
 ### Spring 基础
 
@@ -1705,7 +1705,7 @@
 
 ### 参考
 
-## [Spring/Spring Boot 常用注解总结](https://github.com/Snailclimb/JavaGuide/blob/main/docs/system-design/framework/spring/spring-common-annotations.md)
+## [Spring/Spring Boot 常用注解总结](https://github.com/Snailclimb/StudyBlog/blob/main/docs/system-design/framework/spring/spring-common-annotations.md)
 
 ### Spring Boot 基础注解
 
@@ -1785,7 +1785,7 @@
 
 ## [SpringBoot 入门指南](https://github.com/Snailclimb/springboot-guide)
 
-这是独立的 Spring Boot 入门项目，而不是 JavaGuide 中的一篇文章。以下列出该项目 README 中的知识点目录分类。
+这是独立的 Spring Boot 入门项目，而不是 StudyBlog 中的一篇文章。以下列出该项目 README 中的知识点目录分类。
 
 ### 重要知识点
 
@@ -1795,7 +1795,7 @@
 
 #### 补充
 
-## [IoC & AOP详解（快速搞懂）](https://github.com/Snailclimb/JavaGuide/blob/main/docs/system-design/framework/spring/ioc-and-aop.md)
+## [IoC & AOP详解（快速搞懂）](https://github.com/Snailclimb/StudyBlog/blob/main/docs/system-design/framework/spring/ioc-and-aop.md)
 
 ### IoC （Inversion of control ）
 
@@ -1821,7 +1821,7 @@
 
 ### 参考
 
-## [Spring 事务详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/system-design/framework/spring/spring-transaction.md)
+## [Spring 事务详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/system-design/framework/spring/spring-transaction.md)
 
 ### ⭐️⭐️什么是事务？
 
@@ -1869,7 +1869,7 @@
 
 ### 参考
 
-## [Spring 中的设计模式详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/system-design/framework/spring/spring-design-patterns-summary.md)
+## [Spring 中的设计模式详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/system-design/framework/spring/spring-design-patterns-summary.md)
 
 ### ⭐️⭐️⭐️控制反转(IoC)和依赖注入(DI)
 
@@ -1909,7 +1909,7 @@
 
 ### 参考
 
-## [SpringBoot 自动装配原理详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/system-design/framework/spring/spring-boot-auto-assembly-principles.md)
+## [SpringBoot 自动装配原理详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/system-design/framework/spring/spring-boot-auto-assembly-principles.md)
 
 ### 前言
 

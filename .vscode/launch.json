@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ReflectionDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaBasic.src.ReflectionDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
             "name": "TransientDemo",
             "request": "launch",
             "mainClass": "BackEnd.Java.JavaBasic.src.TransientDemo",

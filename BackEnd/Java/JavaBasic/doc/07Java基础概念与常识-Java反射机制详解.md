@@ -181,10 +181,10 @@ public class ValueInjector {
 
     public static void main(String[] args) throws IllegalAccessException {
         Properties props = new Properties();
-        props.setProperty("app.name", "JavaGuide");
+        props.setProperty("app.name", "StudyBlog");
         AppConfig config = new AppConfig();
         inject(config, props);
-        System.out.println(config.getAppName()); // JavaGuide
+        System.out.println(config.getAppName()); // StudyBlog
     }
 }
 ```
@@ -262,10 +262,10 @@ Class<TargetObject> clazz = TargetObject.class;
 
 ### 4.2 Class.forName()
 ```java
-Class<?> clazz1 = Class.forName("cn.javaguide.TargetObject");
+Class<?> clazz1 = Class.forName("cn.StudyBlog.TargetObject");
 ```
 
-- 参数必须是全限定类名，内部类用 `$` 连接，如 `cn.javaguide.Outer$Inner`。
+- 参数必须是全限定类名，内部类用 `$` 连接，如 `cn.StudyBlog.Outer$Inner`。
 - 单参数版本使用调用方的类加载器，并且会初始化类。
 - 用三参数版本可以控制是否初始化：`Class.forName(name, false, classLoader)`。
 - JDBC 4.0 起，DriverManager 通过 SPI 自动加载驱动，不必再手写 `Class.forName("com.mysql.cj.jdbc.Driver")`。
@@ -280,14 +280,14 @@ Class<? extends TargetObject> clazz2 = o.getClass();
 
 ### 4.4 ClassLoader.loadClass()
 ```java
-Class<?> clazz3 = ClassLoader.getSystemClassLoader().loadClass("cn.javaguide.TargetObject");
+Class<?> clazz3 = ClassLoader.getSystemClassLoader().loadClass("cn.StudyBlog.TargetObject");
 ```
 
 通过类加载器获取 Class 对象只完成加载，不会进行链接和初始化，所以静态代码块不会执行，静态变量也不会被赋值。
 
 ### 4.5 验证初始化时机
 ```java
-package cn.javaguide;
+package cn.StudyBlog;
 
 class Init {
     static {
@@ -300,9 +300,9 @@ public class InitDemo {
         ClassLoader loader = InitDemo.class.getClassLoader();
 
         Class<?> c1 = Init.class;                                      // 无输出
-        Class<?> c2 = loader.loadClass("cn.javaguide.Init");          // 无输出
-        Class<?> c3 = Class.forName("cn.javaguide.Init", false, loader); // 无输出
-        Class<?> c4 = Class.forName("cn.javaguide.Init");             // 输出：Init 静态代码块执行
+        Class<?> c2 = loader.loadClass("cn.StudyBlog.Init");          // 无输出
+        Class<?> c3 = Class.forName("cn.StudyBlog.Init", false, loader); // 无输出
+        Class<?> c4 = Class.forName("cn.StudyBlog.Init");             // 输出：Init 静态代码块执行
 
         System.out.println(c1 == c2 && c2 == c3 && c3 == c4);         // true
     }
@@ -325,13 +325,13 @@ true
 
 ### 5.1 被操作的类 TargetObject
 ```java
-package cn.javaguide;
+package cn.StudyBlog;
 
 public class TargetObject {
     private String value;
 
     public TargetObject() {
-        value = "JavaGuide";
+        value = "StudyBlog";
     }
 
     public void publicMethod(String s) {
@@ -346,7 +346,7 @@ public class TargetObject {
 
 ### 5.2 使用反射操作这个类的方法和字段
 ```java
-package cn.javaguide;
+package cn.StudyBlog;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -360,7 +360,7 @@ public class Main {
          * 获取 TargetObject 类的 Class 对象并创建实例
          * Class.newInstance() 从 JDK 9 起已废弃，应通过构造器创建
          */
-        Class<?> targetClass = Class.forName("cn.javaguide.TargetObject");
+        Class<?> targetClass = Class.forName("cn.StudyBlog.TargetObject");
         TargetObject targetObject = (TargetObject) targetClass.getDeclaredConstructor().newInstance();
 
         /*
@@ -375,7 +375,7 @@ public class Main {
          * 获取指定的 public 方法并调用（需要给出精确的参数类型）
          */
         Method publicMethod = targetClass.getDeclaredMethod("publicMethod", String.class);
-        publicMethod.invoke(targetObject, "JavaGuide");
+        publicMethod.invoke(targetObject, "StudyBlog");
 
         /*
          * 获取 private 字段并修改它的值
@@ -402,8 +402,8 @@ public class Main {
 ```text
 publicMethod
 privateMethod
-I love JavaGuide
-before: JavaGuide
+I love StudyBlog
+before: StudyBlog
 value is Reflection
 ```
 
@@ -411,10 +411,10 @@ value is Reflection
 - 前两行来自 getDeclaredMethods()，它的返回顺序没有保证，两行的先后可能不同。
 - 字段被改成了与构造器默认值不同的 Reflection，所以最后一行能证明修改确实生效。
 - setAccessible(true) 关闭的是 Java 语言层面的访问检查，并不是关闭所有安全机制。本例中 Main 与 TargetObject 位于同一个模块（类路径上的未命名模块），所以可以成功；跨模块访问未 opens 的包会抛 InaccessibleObjectException。
-- 如果运行时抛 ClassNotFoundException，原因通常是 Class.forName() 中的全限定类名与 TargetObject 实际所在的包不一致，需要把 cn.javaguide 改成自己的包名：
+- 如果运行时抛 ClassNotFoundException，原因通常是 Class.forName() 中的全限定类名与 TargetObject 实际所在的包不一致，需要把 cn.StudyBlog 改成自己的包名：
 
 ```java
-Class<?> targetClass = Class.forName("cn.javaguide.TargetObject");
+Class<?> targetClass = Class.forName("cn.StudyBlog.TargetObject");
 ```
 
 ### 5.3 其他常用操作

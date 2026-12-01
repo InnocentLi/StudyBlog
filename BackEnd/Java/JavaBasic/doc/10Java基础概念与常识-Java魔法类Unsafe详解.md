@@ -20,4 +20,4 @@ Unsafe 是 sun.misc 包中的一个类，提供了直接操作内存的能力。
 
 ## 参考资源
 
-- [JavaGuide - Java 魔法类 Unsafe 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/unsafe.md)
+- [StudyBlog - Java 魔法类 Unsafe 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/unsafe.md)

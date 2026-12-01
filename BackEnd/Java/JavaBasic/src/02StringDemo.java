@@ -43,7 +43,8 @@ class StringDemo {
     }
     
     // ============ 3. 线程安全性演示：StringBuilder ============
-    
+    // 这个演示不知道为什么还有问题
+    // TODO
     public static void demonstrateStringBuilderThreadUnsafe() 
             throws InterruptedException {
         System.out.println("\n--- 3. StringBuilder 线程不安全演示 ---");

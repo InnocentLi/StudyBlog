@@ -19,4 +19,4 @@ BigDecimal 是 Java 中用于精确表示十进制数字的类，解决了浮点
 
 ## 参考资源
 
-- [JavaGuide - BigDecimal 详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/bigdecimal.md)
+- [StudyBlog - BigDecimal 详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/bigdecimal.md)

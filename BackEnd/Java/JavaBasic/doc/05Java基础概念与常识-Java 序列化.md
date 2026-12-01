@@ -647,7 +647,7 @@ class Order implements Serializable {
 Java 原生序列化还能够保留同一对象图内的共享引用关系和循环引用关系，而不是无限递归复制对象。
 
 ## 8. 为什么不推荐使用 JDK 自带的序列化？
-JavaGuide 原文主要从三个方面解释。
+StudyBlog 原文主要从三个方面解释。
 
 ### 8.1 不支持通用的跨语言调用
 JDK 原生序列化使用 Java 特有的对象序列化格式。
@@ -704,7 +704,7 @@ Object obj = ois.readObject();
 | 典型场景 | 历史 Java 系统、特定内部需求 |
 
 ## 9. 常见序列化协议有哪些？
-JavaGuide 主要介绍了五类方案：
+StudyBlog 主要介绍了五类方案：
 - JDK 原生序列化
 - Kryo
 - Protobuf

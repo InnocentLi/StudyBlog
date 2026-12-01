@@ -19,4 +19,4 @@ SPI（Service Provider Interface）是 Java 提供的一种服务发现机制，
 
 ## 参考资源
 
-- [JavaGuide - Java SPI 机制详解](https://github.com/Snailclimb/JavaGuide/blob/main/docs/java/basis/spi.md)
+- [StudyBlog - Java SPI 机制详解](https://github.com/Snailclimb/StudyBlog/blob/main/docs/java/basis/spi.md)

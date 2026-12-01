@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "TransientDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaBasic.src.TransientDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
+            "name": "ValuePassingDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaBasic.src.ValuePassingDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
             "name": "StringDemo",
             "request": "launch",
             "mainClass": "BackEnd.Java.JavaBasic.src.StringDemo",

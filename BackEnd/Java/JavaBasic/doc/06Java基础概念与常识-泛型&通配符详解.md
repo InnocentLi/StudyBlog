@@ -53,8 +53,10 @@ String s2 = list2.get(0);         // 无需手写强转，编译器自动插入 
 | 泛型方法 | 返回值前 `<E> void f(E e)` | 仅该方法 | 每次调用时由实参推断 |
 
 ### 2.1 泛型类
+
+> 这里T 可以是任意标识符，习惯上：T=Type，E=Element，K=Key，V=Value，R=Result
+
 ```java
-// T 可以是任意标识符，习惯上：T=Type，E=Element，K=Key，V=Value，R=Result
 public class Generic<T> {
     private T key;
 

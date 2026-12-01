@@ -1,6 +1,7 @@
 # 08 Java 代理模式详解（静态代理 / JDK 动态代理 / CGLIB）
 
-2026年12月1日 · @Li
+
+代码示例：[静态代理与 JDK 动态代理](../src/08ProxyDemo.java)；[CGLIB 动态代理](../src/08CglibProxyDemo.java)（需添加 CGLIB 依赖）。
 
 ## 1. 代理模式
 一句话总结：用代理对象代替对真实对象（real object）的访问，在不修改目标对象代码的前提下，在目标方法执行前后加入额外逻辑，从而扩展目标对象的功能。
@@ -328,6 +329,8 @@ public interface MethodInterceptor extends Callback {
 
 #### 3.2.3 代码示例
 不同于 JDK 动态代理不需要额外依赖，CGLIB 属于开源项目，单独使用时需要手动添加依赖：
+
+本项目已在 [pom.xml](../pom.xml) 中声明 CGLIB 依赖，可在 `JavaBasic` 目录执行 `mvn compile` 编译示例。
 
 ```xml
 <dependency>

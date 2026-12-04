@@ -29,6 +29,7 @@ class ObjectOthersDemo {
     // ============ ② toString() 示例 ============
     
     // 未重写 toString 的类
+    @SuppressWarnings("all")
     static class PersonWithoutToString {
         private String name = "Tom";
     }
@@ -100,7 +101,7 @@ class ObjectOthersDemo {
     }
     
     // ============ ④ == vs equals() 示例 ============
-    
+    @SuppressWarnings("all")
     public static void demonstrateEqualsAndEquality() {
         System.out.println("--- ④ == vs equals() 示例 ---");
         

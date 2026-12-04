@@ -155,7 +155,7 @@ class StringDemo {
     }
     
     // ============ 6. 字符串拼接性能对比 ============
-    
+    @SuppressWarnings("all")
     public static void demonstrateStringConcatenationPerformance() {
         System.out.println("\n--- 6. 字符串拼接性能对比 ---");
         
@@ -221,18 +221,24 @@ class StringDemo {
     }
     
     // ============ 9. JDK 8 vs JDK 9+ 字符串存储 ============
-    
     public static void demonstrateStringStorage() {
         System.out.println("\n--- 9. JDK 8 vs JDK 9+ 字符串存储 ---");
         
         String english = "Hello"; // 可使用 Latin-1 (1 字节/字符)
         String chinese = "你好"; // 需要 UTF-16 (2 字节/字符)
         
+
+        System.out.println("  * 实际字节数可能与对象在内存中的占用不同!!!!");
+
         System.out.println("JDK 8：");
+        System.out.println("  'Hello' 字符串对象大小*（实际字节数）：" + english.getBytes().length + " 字节");
+        System.out.println("  '你好' 字符串对象大小*（实际字节数）：" + chinese.getBytes().length + " 字节");
         System.out.println("  'Hello' 占用 10 字节（5个 char * 2字节）");
         System.out.println("  '你好' 占用 4 字节（2个 char * 2字节）");
         
         System.out.println("JDK 9+ (Compact Strings)：");
+        System.out.println("  'Hello' 字符串对象大小：" + english.getBytes().length + " 字节");
+        System.out.println("  '你好' 字符串对象大小：" + chinese.getBytes().length + " 字节");
         System.out.println("  'Hello' 占用 5 字节（5个 Latin-1 字符 * 1字节）");
         System.out.println("  '你好' 占用 4 字节（2个 UTF-16 字符 * 2字节）");
     }

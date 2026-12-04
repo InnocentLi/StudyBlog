@@ -20,7 +20,7 @@ class BigDecimalDemo {
         demonstrateCollections();
         demonstrateBigDecimalUtil();
     }
-
+    // 演示浮点数精度问题
     private static void demonstrateFloatingPointPrecision() {
         System.out.println("=== 浮点数精度问题 ===");
         float a = 2.0f - 1.9f;
@@ -34,7 +34,7 @@ class BigDecimalDemo {
         BigDecimal right = new BigDecimal("0.9").subtract(new BigDecimal("0.8"));
         System.out.println("BigDecimal 比较结果：" + left.compareTo(right));
     }
-
+    // 演示 BigDecimal 的创建方式
     private static void demonstrateCreation() {
         System.out.println("\n=== BigDecimal 创建方式 ===");
         System.out.println("new BigDecimal(double)："
@@ -54,7 +54,7 @@ class BigDecimalDemo {
         total = total.add(new BigDecimal("2"));
         System.out.println("接收 add 结果：" + total);
     }
-
+    // 演示 BigDecimal 的加减乘除操作
     private static void demonstrateArithmetic() {
         System.out.println("\n=== 加减乘除 ===");
         BigDecimal a = new BigDecimal("1.0");
@@ -79,6 +79,7 @@ class BigDecimalDemo {
         }
     }
 
+    // 演示 BigDecimal 的舍入和小数位处理
     private static void demonstrateRounding() {
         System.out.println("\n=== 舍入和小数位 ===");
         BigDecimal value = new BigDecimal("1.2550");
@@ -118,6 +119,7 @@ class BigDecimalDemo {
                 (amount.compareTo(BigDecimal.ZERO) > 0));
     }
 
+    // 演示 BigDecimal 在集合中的行为
     private static void demonstrateCollections() {
         System.out.println("\n=== HashSet 和 TreeSet ===");
         BigDecimal one = new BigDecimal("1");
@@ -136,6 +138,7 @@ class BigDecimalDemo {
                 normalized.equals(one));
     }
 
+    // 演示 BigDecimal 的工具方法
     private static void demonstrateBigDecimalUtil() {
         System.out.println("\n=== BigDecimal 工具方法示例 ===");
         System.out.println("0.1 + 0.2：" +

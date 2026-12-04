@@ -6,6 +6,41 @@
     "configurations": [
         {
             "type": "java",
+            "name": "IODesignPatternsDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaIO.src.IODesignPatternsDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
+            "name": "JavaIOBasicDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaIO.src.JavaIOBasicDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
+            "name": "SetDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaSet.src.SetDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
+            "name": "ProxyDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaBasic.src.ProxyDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
+            "name": "SerializationDemo",
+            "request": "launch",
+            "mainClass": "BackEnd.Java.JavaBasic.src.SerializationDemo",
+            "projectName": "StudyBlog_fa1c6b50"
+        },
+        {
+            "type": "java",
             "name": "BigDecimalDemo",
             "request": "launch",
             "mainClass": "BackEnd.Java.JavaBasic.src.BigDecimalDemo",

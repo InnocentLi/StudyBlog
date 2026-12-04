@@ -1,4 +1,5 @@
-# 16 Java IO 流复习总结
+# 16 Java IO 流 basic
+配套可运行示例：[16JavaIOBasicDemo](../src/16JavaIOBasicDemo.java)。
 
 ## 1. IO 流简介
 一句话：IO 是数据在内存与外部（文件、网络、数据库）之间的输入/输出。Java IO 按方向分为输入流和输出流，按处理单位分为字节流和字符流，常用的 40 多个流类都派生自 4 个抽象基类。

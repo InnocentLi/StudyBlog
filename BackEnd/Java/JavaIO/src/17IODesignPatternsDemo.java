@@ -63,6 +63,13 @@ class IODesignPatternsDemo {
     private static void demonstrateDecorator() throws IOException {
         System.out.println("=== 装饰器 ===");
         byte[] source = {'a', 'Z', (byte) 0xff};
+        /*
+         * 使用装饰器模式，将输入流转换为大写字母输入流
+         * 创建大写字母输入流，装饰原始输入流
+         * 装饰器模式通过包装原始输入流，实现对其功能的增强
+         * 这里使用了多层装饰，先是字节数组输入流，再是缓冲输入流，最后是大写字母输入流
+         * 开始使用装饰器模式读取数据
+         */
         try (InputStream in = new UpperCaseInputStream(
                 new BufferedInputStream(new ByteArrayInputStream(source)))) {
             int first = in.read();
@@ -73,6 +80,7 @@ class IODesignPatternsDemo {
                 throw new IOException("装饰器读取结果不正确");
             }
         }
+        
         try (InputStream in = new UpperCaseInputStream(new ByteArrayInputStream(source))) {
             byte[] buffer = {'?', '?', '?', '?', '?'};
             int count = in.read(buffer, 1, 3);
